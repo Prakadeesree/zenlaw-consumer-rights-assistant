@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sage-50: #F4F7F4;
+  --color-sage-100: #E6EFE6;
+  --color-sage-200: #C9DAC9;
+  --color-sage-300: #A3BFA3;
+  --color-sage-400: #7DA67D;
+  --color-sage-500: #5F8B5F;
+  --color-sage-600: #466E46;
+  --color-sage-700: #385838;
+  --color-sage-800: #2E472E;
+  --color-sage-900: #273A27;
+
+  --color-paper-bg: #FCFCFB;
+  --color-paper-surface: #FFFFFF;
+  --color-text-main: #2D3748;
+  --color-text-muted: #718096;
+}
+
+body {
+  background-color: var(--color-paper-bg);
+  color: var(--color-text-main);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.chat-user {
+  background-color: var(--color-sage-50);
+  border: 1px solid var(--color-sage-100);
+  color: var(--color-text-main);
+  border-radius: 16px;
+  padding: 16px 20px;
+}
+
+.chat-ai {
+  background-color: transparent;
+  color: var(--color-text-main);
+  padding: 16px 20px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #CBD5E1;
+}
+
+.prose p {
+  margin-bottom: 1rem;
+}
+.prose p:last-child {
+  margin-bottom: 0;
+}
